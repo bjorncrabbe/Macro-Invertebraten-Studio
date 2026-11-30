@@ -39,7 +39,7 @@ stap_17;A;Achterlijf zonder ademhalingshoorntjes;;Dolichopodidae;
 stap_17;B;Achterlijf met ademhalingshoorntjes;;Empididae;
 stap_18;A;Achterpoten reiken verder dan de vleugelscheden;;Empididae;
 stap_18;B;Achterpoten reiken (bijna) niet verder dan de vleugelscheden;stap_19;
-Stap_19;A;Achterlijfsegmenten met opvallende uitgroeiingen;;Athericidae;
+stap_19;A;Achterlijfsegmenten met opvallende uitgroeiingen;;Athericidae;
 stap_19;B;Achterlijfsegmenten zonder opvallende uitgroeiingen;stap_20;
 stap_20;A;Instulpingen op borststuk nabij de ademhalingshoorntjes;;Tabanidae;
 stap_20;B;Geen instulpingen op borststuk nabij de ademhalingshoorntjes;;Rhagionidae;

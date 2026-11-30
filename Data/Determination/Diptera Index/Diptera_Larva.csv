@@ -1,9 +1,9 @@
-ID;OPTIE;TEKST;VOLGENDE;RESULTAAT
-stap_1;A;Kopkapsel goed ontwikkeld (doch kan grotendeels ingetrokken zijn) en verhoornd, duidelijk zichtbaar;stap_2;
-stap_1;B;Kopkapsel weinig of niet ontwikkeld, meestal inwendig, moeilijk of niet zichtbaar. Lichaam niet gepantserd!;stap_18;
-stap_2;A;Schijnpootje(s) op eerste borststuksegment, nabij kopkapsel;stap_3;
+ID;OPTIE;TEKST;VOLGENDE;RESULTAAT;AFBEELDING
+stap_1;A;Kopkapsel goed ontwikkeld (doch kan grotendeels ingetrokken zijn) en verhoornd, duidelijk zichtbaar;stap_2;;IMAGES/LARVA/stap_1_A_1.jpg|IMAGES/LARVA/stap_1_A_2.jpg|IMAGES/LARVA/stap_1_A_3.jpg|IMAGES/LARVA/stap_1_A_4.jpg|IMAGES/LARVA/stap_1_A_5.jpg
+stap_1;B;Kopkapsel weinig of niet ontwikkeld, meestal inwendig, moeilijk of niet zichtbaar. Lichaam niet gepantserd!;stap_18;;IMAGES/LARVA/stap_1_B_1.jpg|IMAGES/LARVA/stap_1_B_2.jpg|IMAGES/LARVA/stap_1_B_3.jpg|IMAGES/LARVA/stap_1_B_4.jpg|IMAGES/LARVA/stap_1_B_5.jpg|IMAGES/LARVA/stap_1_B_6.jpg|IMAGES/LARVA/stap_1_B_7.jpg
+stap_2;A;Schijnpootje(s) op eerste borststuksegment, nabij kopkapsel;stap_3;IMAGES/LARVA/stap_2_A_1.jpg|IMAGES/LARVA/stap_2_A_2.jpg|IMAGES/LARVA/stap_2_A_3.jpg|IMAGES/LARVA/stap_2_A_4.jpg
 stap_2;B;Geen schijnpootjes op eerste borststuksegment;stap_6;
-stap_3;A;Geen duidelijke naschuivers, achterlijf opgezwollen. Waaiervormige monddelen;;Simulidae;
+stap_3;A;Geen duidelijke naschuivers, achterlijf opgezwollen. Waaiervormige monddelen;;Simulidae;IMAGES/LARVA/stap_3_A_1.jpg|IMAGES/LARVA/stap_3_A_2.jpg;
 stap_3;B;2 naschuivers, mond eindstandig;stap_4;
 stap_3;C;1 naschuiver, mond onderstandig met verticaal oplopend voorhoofd;stap_5;
 stap_4;A;2 paar tubuli op achterlijfsegmenten;;Chironomidae TP;

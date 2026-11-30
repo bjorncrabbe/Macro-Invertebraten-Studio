@@ -1,0 +1,42 @@
+﻿ID;OPTIE;TEKST;VOLGENDE;RESULTAAT
+stap_1;A;Lichaam zit voor een groot deel verborgen in één schaal, schelp of schild;stap_2;
+stap_1;B;Minstens het achterlijf is vrij zichtbaar , duidelijk gesegmenteerd;stap_6;
+stap_2;A;1 Dorsale schaal of schild,sterke dorso-ventraal afgeplat;stap_3;IMAGES/stap_2_A_1.jpg|IMAGES/stap_2_A_2.jpg|IMAGES/stap_2_A_3.JPG;
+stap_2;B;Schelpvormig, bestaat uit 2 kleppen, zijdelings afgeplat;stap_5;IMAGES/stap_2_B_1.jpg;
+stap_3;A;staart bestaat uit 2 lange naast elkaar gelegen priemen;;Triopsidae,IMAGES/stap_3_A_1.jpg;
+stap_3;B;staart bestaat uit 2 ovale, naast elkaar gelegen plaatjes;;Argulidae;IMAGES/stap_3_B_1.jpg;
+stap_3;C;Geen staart zichtbaar wel 1 of 2(grote) schaarpoten (brachyura);stap_4;IMAGES/stap_3_C_1.jpg;
+stap_4;A;Voorrand schild tussen de ogen met 4 stekels/knobbels ;;Varunidae;IMAGES/stap_4_A_1.jpg;
+stap_4;B;Voorrand schild tussen de ogen met 5 stekels/knobbels;;Carcinidae;IMAGES/stap_4_B_1.jpg;
+stap_4;C;geen stekels tussen de ogen aan de voorrand van het schild;;Panopeidae;IMAGES/stap_4_C_1.jpg;
+stap_5;A;>11mm,Schelp eivormig;;Limnadiidae;IMAGES/stap_5_A_1.jpg;
+stap_5;B;<11mm,schelp enigszins rechthoekig met opvallende groeilijnen;;Leptestheriidae;IMAGES/stap_5_B_1.jpg;
+stap_5;C;<2mm, schelpje( meestal)enigszins niervormig, geen opvallende groeilijnen;;Ostracoda;IMAGES/stap_5_C_1.jpg;
+stap_6;A;Borststuk dorsaal grotendeels of volledig gepantserd;stap_7;IMAGES/stap_6_A_1.jpg|IMAGES/stap_6_A_2.jpg|IMAGES/stap_6_A_3.jpg;
+stap_6;B;Borststuk dorsaal niet gepantserd, vrije borstsegmenten zichtbaar;stap_11;IMAGES/stap_6_B_1.jpg|IMAGES/stap_6_B_2.jpg|IMAGES/stap_6_B_3.jpg;
+stap_7;A;alle poten enkelvoudig, voorste poten met grijporgaan, achterste deel rugschild met borstsegmenten vergroeid;stap_8;IMAGES/stap_7_A_1.jpg|IMAGES/stap_7_A_2.jpg;
+stap_7;B;alle poten gesplitst in 2, geen grijppoten, achterste deel rugschild niet met borstsegmenten vergroeid, vrouwtjes met broedbuidel;;Mysidae;IMAGES/stap_7_B_1.jpg|IMAGES/stap_7_B_2.jpg;
+stap_8;A;Styloceriet aanwezig, getande en zijdelings afgevlakte kam(zwaardvormig) tussen de ogen aanwezig;stap_9;IMAGES/stap_8_A_1.jpg|IMAGES/stap_8_A_2.jpg;
+stap_8;B;Styloceriet afwezig, uitstekende doorn(en) aanwezig tussen de ogen maar nooit zijdelings zwaardvormig afgevlakt en getand;stap_10;IMAGES/stap_8_B_1.jpg;
+stap_9;A;bovenzijde van de kam tussen de ogen fijn getand, haarborsteltjes op het uiteinde van de grijppoten;;Atyidae;IMAGES/stap_9_A_1.jpg;
+stap_9;B;Bovenzijde van de kam tussen de ogen grof getand, geen haarborsteltjes op het uiteinde van de grijppoten;;Palaemonidae;IMAGES/stap_9_B_1.jpg;
+stap_10;A;Carpus van schaarpoot met een opvallende grote stekel,  antenale schub met bolle binnenlob, carpax altijd met 1stekel achter het oog;;Cambaridae;IMAGES/stap_10_A_1.jpg|IMAGES/stap_10_A_2.jpg|IMAGES/stap_10_A_3.jpg;
+stap_10;B;Carpus van schaarpoot zonder opvallende grote steken, antenale schub met rechte binnenlob,carpax met 1 of 2 stekels achter het oog;;Astacidae;IMAGES/stap_10_B_1.jpg|IMAGES/stap_10_B_2.jpg|IMAGES/stap_10_B_3.jpg;
+stap_11;A;duidelijke 'visstaart' gevormd door 2 driehoekige plaatjes, lichaam rond in doorsnede;;Chirocehalidae;IMAGES/stap_11_A_1.JPG;
+stap_11;B;Achterlijf geen 'visstaart', lichaam afgeplat(dorsoventraal of zijdelings);stap_12;IMAGES/stap_6_B_1.JPG|IMAGES/stap_6_B_2.jPG;
+stap_12;A;Lichaam sterk zijdelings afgeplat;stap_13;IMAGES/stap_12_A_1.jpg|IMAGES/stap_12_A_2.jpg;
+stap_12;B;lichaam (enigszins) dorsoventraal afgeplat;stap_16;IMAGES/stap_12_B_1.jpg|IMAGES/stap_12_B_2.jpg
+stap_13;A;Eerste antennenpaar veel korter dan 2e antennenpaar;;Talitridae;IMAGES/stap_13_A_1.jpg;
+stap_13;B;Eerste antennenpaar langer of even lang als het 2e antennenpaar;stap_14;IMAGES/stap_13_B_1.jpg;
+stap_14;A;Doorntjes aanwezig op  de laatste achterlijfsegmenten;;Gammaridae;IMAGES/stap_12_A_1.jpg|IMAGES/stap_14_A_2.jpg;
+stap_14;B;Geen doorntjes op de de laatste achterlijfsegmenten;stap_15;IMAGES/stap_14_B_1.jpg|IMAGES/stap_14_B_2.jpg;
+stap_15;A;opvallende lange en dense haarzoom op et 2e pootpaar(gnathopode);;Corophiidae(Partim:leptocheirus pilosus);IMAGES/stap_15_A_1.jpg;
+stap_15;B;Geen opvallende lange en dense haarzoom op het 2e pootpaar;;Crangonyctidae
+stap_16;A;Sterk verdikt 2e antennepaar, laatste paar looppoten duidelijk langer dan andere pootparen;;Corophiidae(partim);IMAGES/stap_16_A_1.jpg|IMAGES/stap_16_A_2.jpg;
+stap_16;B;2e antennenpaar niet opvallend sterk verdikt, looppoten ongeveer van gelijke lengte of gradueel in lengte toenemend;stap_17;IMAGES/stap_6_B_1.JPG|IMAGES/stap_16_B_1.jpg|IMAGES/stap_16_B_2.jpg;
+stap_17;A;1e antennenpaar enigszins verdikt, 1e pootpaar vergroot en tangvormig, fijne kieuwen van bovenaf zichtbaar op laatste achterlijfsegmenten, habitus langgerekt;;Tanaididae;IMAGES/stap_17_A_1.jpg|IMAGES/stap_17_A_2.jpg|IMAGES/stap_17_A_3.jpg;
+stap_17;B;1e antennepaar niet opvallend verdikt, 1epootpaar niet afwijkend van volgende, geen fijne kieuwdraden van bovenaf zichtbaar op laatste achterlijfsegmenten,habitus pissebedachtig;stap_18;IMAGES/stap_17_B_1.jpg|IMAGES/stap_17_B_2.jpg|IMAGES/stap_17_B_3.jpg;
+stap_18;A;uropoden ver voorbij het achterlijf uitstekend, draadvormig gevorkt;;Asellidae;IMAGES/stap_18_A_1.jpg;
+stap_18;B;uropoden zeer kort of niet voorbij het achterlijf uitstekend;stap_19;
+stap_19;A;Habitus sterk gewelfd, soms opgerold, ogen eerder zijdelings geplaatst, uropoden lange afgeplatte druppelvorm;;SphaeromatidaeIMAGES/stap_19_A_1.jpg|IMAGES/stap_19_A_2.jpg|IMAGES/stap_19_A_3.jpg;
+stap_19;B;Habitus zeer vlak, ogen niet zijdelings ingeplant,uropoden zeer kort of niet zichtbaar;;Janiridae;IMAGES/stap_17_B_2.jpg;

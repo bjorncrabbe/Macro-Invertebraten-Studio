@@ -12,6 +12,9 @@ class DeterminationEngine:
         self.current_step = "stap_1"
 
         self.result = None
+        # Bewaar de stap vóór elke geldige keuze, zodat teruggaan mogelijk is.
+        self.history = []
+        self.image_base_path = None
 
         print(self.database)
 
@@ -37,8 +40,10 @@ class DeterminationEngine:
             )
 
         self.database.clear()
+        self.image_base_path = os.path.dirname(path)
         self.current_step = "stap_1"
         self.result = None
+        self.history = []
 
         with open(
                 path,
@@ -62,6 +67,8 @@ class DeterminationEngine:
                 self.database[step][option] = {
 
                     "tekst": row["TEKST"],
+                    # Optionele fotoverwijzing, relatief aan de map van de CSV.
+                    "afbeeldingen": self._resolve_image_paths(row.get("AFBEELDING", "")),
 
                     "next": (
                         None
@@ -75,6 +82,26 @@ class DeterminationEngine:
                         else row["RESULTAAT"]
                     )
                 }
+    def _resolve_image_paths(self, image_paths):
+        """Lees één of meer bestaande afbeeldingspaden uit een CSV-cel."""
+        if not image_paths or not self.image_base_path:
+            return []
+
+        resolved_paths = []
+        # Meerdere paden in AFBEELDING worden gescheiden door |.
+        for image_path in str(image_paths).split("|"):
+            image_path = image_path.strip()
+            if not image_path:
+                continue
+            # Zowel / als \\ in CSV-verwijzingen ondersteunen.
+            image_path = image_path.replace("\\\\", os.sep).replace("/", os.sep)
+            resolved = os.path.normpath(
+                os.path.join(self.image_base_path, image_path)
+            )
+            if os.path.isfile(resolved):
+                resolved_paths.append(resolved)
+        return resolved_paths
+
     def get_options(self):
 
 
@@ -97,6 +124,10 @@ class DeterminationEngine:
 
         keuze = options[option]
 
+        # Ook een keuze die meteen een resultaat oplevert, moet ongedaan
+        # gemaakt kunnen worden. Daarom bewaren we de huidige stap altijd.
+        self.history.append(self.current_step)
+
         if keuze["result"] is not None:
 
             self.result = keuze["result"]
@@ -107,11 +138,21 @@ class DeterminationEngine:
 
         return False
 
+    def go_back(self):
+        """Ga één stap terug in de actieve determinatiesleutel."""
+        if not self.history:
+            return False
+
+        self.current_step = self.history.pop()
+        self.result = None
+        return True
+
     def reset(self):
         """Reset de determinatiesleutel."""
 
         self.current_step = "stap_1"
         self.result = None
+        self.history = []
 
     def get_result(self):
         """Geef het huidige resultaat terug."""

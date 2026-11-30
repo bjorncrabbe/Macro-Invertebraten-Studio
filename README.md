@@ -78,11 +78,19 @@ Macro-Invertebraten-Studio/
 ├── controllers/      # Controllers tussen GUI en backend
 ├── Data/             # Determinatiesleutels en applicatiegegevens
 ├── gui/              # Grafische gebruikersinterface
-├── test_files/       # Tests en testdata
-├── threads/          # Achtergrondtaken
-├── Tools/            # Hulpmiddelen voor o.a. Excel/determinatiesleutels
+├── tests/            # Testcode en testdata
+├── Tools/            # Analyse-, debug- en releasehulpmiddelen
+├── archive/          # Oude, niet meer gebruikte bronbestanden
 │
-├── Main.py           # Startpunt van de applicatie
-├── config.py         # Configuratie
+├── Main.py           # Start de applicatie
+├── config.py         # Bestands- en AI-configuratie
+├── MacroInvertebratenStudio_Collegas.spec  # Build voor collega's
 ├── keras_model.h5    # AI-model
 └── labels.txt        # Labels voor het AI-model
+```
+
+Voor normaal gebruik hoef je alleen `Main.py` te starten. De modules in
+`backend/`, `controllers/` en `gui/` zijn onderdelen van de applicatie en horen
+gescheiden te blijven; zo kan een wijziging aan bijvoorbeeld Excel-export de
+camera- en schermcode ongemoeid laten. Determinatiegegevens en foto's staan in
+`Data/Determination/` en blijven los van de Python-code.

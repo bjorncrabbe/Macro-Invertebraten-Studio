@@ -31,6 +31,11 @@ Thumbs.db
 *.bak
 ~*
 
+# Locally generated Windows releases
+build_*/
+dist_*/
+Macro-Invertebraten-Studio_Collegas.zip
+
 # Secrets / local configuration
 .env
 .env.*

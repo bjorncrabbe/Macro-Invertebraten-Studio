@@ -4,11 +4,10 @@ os.environ["TF_USE_LEGACY_KERAS"] = "1"
 
 import cv2
 import numpy as np
-import tensorflow as tf
-
-from config import *
 from collections import deque
-tf.config.set_visible_devices([], "GPU")
+
+from config import AI_INPUT_SIZE, LABELS_PATH, MODEL_PATH
+from backend.image_quality import frame_quality_issue
 
 
 class AIEngine:
@@ -19,11 +18,25 @@ class AIEngine:
         self.labels = []
         self.loaded = False
         self.history = deque(maxlen=5)
+        self.load_error = None
+        self.last_frame_error = None
         self.load()
 
     def load(self):
+        """Load TensorFlow and the model on the calling thread.
 
+        The controller calls this from a background thread so TensorFlow's
+        one-time initialization does not block the application window.
+        """
         try:
+            os.environ["TF_USE_LEGACY_KERAS"] = "1"
+            import tensorflow as tf
+
+            try:
+                tf.config.set_visible_devices([], "GPU")
+            except RuntimeError:
+                # TensorFlow may already have initialized its devices.
+                pass
 
             self.model = tf.keras.models.load_model(
                 MODEL_PATH,
@@ -33,11 +46,8 @@ class AIEngine:
 
 
         except Exception as err:
-
             print(f"TensorFlow load mislukt: {err}")
-
             try:
-
                 import tf_keras
 
                 self.model = tf_keras.models.load_model(
@@ -46,15 +56,14 @@ class AIEngine:
                 )
 
             except Exception as e:
-
-                print(e)
-                return
+                self.load_error = str(e)
+                print(f"AI-model kon niet worden geladen: {e}")
+                return False
 
         # Controleer of labels.txt bestaat
         if not os.path.exists(LABELS_PATH):
-            raise FileNotFoundError(
-                f"Labelsbestand niet gevonden: {LABELS_PATH}"
-            )
+            self.load_error = f"Labelsbestand niet gevonden: {LABELS_PATH}"
+            return False
 
         self.labels = []
 
@@ -73,6 +82,7 @@ class AIEngine:
         self.loaded = True
 
         print("AI Engine gestart.")
+        return True
 
     def preprocess(self, frame):
 
@@ -95,6 +105,12 @@ class AIEngine:
         return img
 
     def predict(self, frame):
+
+        self.last_frame_error = frame_quality_issue(frame)
+
+        if self.last_frame_error:
+            self.history.clear()
+            return None, 0
 
         if not self.loaded:
             return None, 0
